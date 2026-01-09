@@ -1,0 +1,14 @@
+{
+    "scan_enabled": true,
+    "scan_interval": 5.0,
+    "thread_mode": true,
+    "thread_targets": {},
+    "timeout_enabled": false,
+    "timeout_seconds": 5.0,
+    "toggle_mode": false,
+    "whitelist_enabled": true,
+    "whitelist_exe": [
+        "RobloxPlayerBeta.exe",
+        "javaw.exe"
+    ]
+}
